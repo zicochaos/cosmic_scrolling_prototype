@@ -22,8 +22,9 @@ use crate::utils::prelude::*;
 use super::tiling::{Data, PlaceholderType, TilingBlocker};
 
 const DEFAULT_COLUMN_FRACTION: f64 = 0.66;
-/// Genuinely new toplevels open at the narrowest preset.
-const NEW_TOPLEVEL_COLUMN_FRACTION: f64 = 0.33;
+/// Genuinely new toplevels open at the middle preset, the same width one
+/// `Super+R` press gives a freshly opened column.
+const NEW_TOPLEVEL_COLUMN_FRACTION: f64 = 0.5;
 const COLUMN_WIDTH_PRESETS: [f64; 4] = [0.33, 0.5, 0.66, 1.0];
 const MIN_COLUMN_FRACTION: f64 = 0.33;
 const MAX_COLUMN_FRACTION: f64 = 1.0;
