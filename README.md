@@ -224,8 +224,9 @@ Scrolling keyboard and touchpad controls:
   100%.
 - Three-finger horizontal touchpad movement — pan the scrolling strip.
 
-A new window opens in its own 33% column after the focused column. Restored,
-dragged and engine-switched columns keep the 66% default.
+A new window opens in its own 66% column after the focused column. The
+narrower 33% start (2026-10-11) was reverted on 2026-12-01: `Super+R` reached
+the preferred 66% only after two presses.
 
 Pointer window placement and horizontal or vertical mouse resizing are also
 supported.
