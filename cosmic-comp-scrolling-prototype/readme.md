@@ -44,7 +44,7 @@ sudo apt install \
     libdisplay-info-dev
 ```
 
-You also need a Rust toolchain new enough for `rust-version = "1.93"`
+You also need a Rust toolchain new enough for `rust-version = "1.95"`
 (`Cargo.toml`) and the 2024 edition. Debian/Ubuntu's packaged `rustc`/`cargo`
 are normally far too old for this; install a current toolchain with
 [rustup](https://rustup.rs) instead:
