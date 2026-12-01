@@ -115,12 +115,11 @@ pub fn spawn_workspaces(tx: mpsc::Sender<ActiveWorkspaceTiling>) -> SyncSender<A
                         {
                             if let Some(cosmic_handle) = &w.cosmic_handle {
                                 cosmic_handle.set_tiling_state(tiling);
-                                state
-                                    .workspace_state
-                                    .workspace_manager()
-                                    .get()
-                                    .unwrap()
-                                    .commit();
+                                if let Ok(workspace_manager) =
+                                    state.workspace_state.workspace_manager().get()
+                                {
+                                    workspace_manager.commit();
+                                }
                             }
                         } else {
                             error!("Workspace from a pending layout change no longer exists; not applying its tiling state");
@@ -140,12 +139,11 @@ pub fn spawn_workspaces(tx: mpsc::Sender<ActiveWorkspaceTiling>) -> SyncSender<A
                                 cosmic_handle.set_tiling_state(tiling);
                             }
                         }
-                        state
-                            .workspace_state
-                            .workspace_manager()
-                            .get()
-                            .unwrap()
-                            .commit();
+                        if let Ok(workspace_manager) =
+                            state.workspace_state.workspace_manager().get()
+                        {
+                            workspace_manager.commit();
+                        }
                     }
                     Event::Closed => {
                         state.running = false;
