@@ -24,9 +24,10 @@ panel configuration.
 
 This fork carries the following fixes over upstream
 `miguel-das/cosmic_scrolling_prototype`, and keeps the compositor current
-with `pop-os/cosmic-comp` (currently `epoch-1.11.0` / `8cb1802`, 88 commits
+with `pop-os/cosmic-comp` (currently `epoch-1.12.0` / `0681eaf`, 144 commits
 past the original `8304b18` base — smithay bump, tablet emulation, session
-lock layers, cursor hiding, modal dialogs, virtual keyboard; base recorded in `cosmic-comp-scrolling-prototype/UPSTREAM_BASE`). Each fix landed as a
+lock layers, cursor hiding and size, modal dialogs, virtual keyboard,
+`cosmic-comp-ipc`, `zbus` 6, touchpad natural-scroll default; base recorded in `cosmic-comp-scrolling-prototype/UPSTREAM_BASE`). Each fix landed as a
 separately tested commit; the review order is preserved on the
 `fix/review-findings` branch.
 
@@ -110,7 +111,7 @@ sudo apt install \
     libdisplay-info-dev
 ```
 
-You also need a Rust toolchain new enough for `rust-version = "1.93"`
+You also need a Rust toolchain new enough for `rust-version = "1.95"`
 (`Cargo.toml`) and the 2024 edition. Debian/Ubuntu's packaged `rustc`/`cargo`
 are normally far too old for this; install a current toolchain with
 [rustup](https://rustup.rs) instead:
