@@ -15,6 +15,7 @@ super = Super
 shift = Shift
 arrow-keys = strzałki
 tiled = Kafelki
+tiled-scrolling = Kafelki (Przewijanie)
 floating = Pływające okna
 tiling = Kafelkowanie
 scrolling = Przewijanie
